@@ -4,9 +4,9 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/orders.png" width="250"/>
-  <img src="assets/screenshots/customers.png" width="250"/>
-  <img src="assets/screenshots/subscriptions.png" width="250"/>
+  <img src="assets/screenshots/1.png" width="250"/>
+  <img src="assets/screenshots/2.png" width="250"/>
+  <img src="assets/screenshots/3.png" width="250"/>
 </p>
 
 ## Features
